@@ -1,0 +1,41 @@
+# ================================
+# Python Virtual Environments
+# ================================
+venv/
+tf_env/
+.env/
+*.env
+
+# ================================
+# Python Cache & Compiled Files
+# ================================
+_pycache_/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# ================================
+# Jupyter Notebook Checkpoints
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# Machine Learning Models (Large)
+# ================================
+*.h5
+*.pkl
+*.joblib
+*.pickle
+
+# ================================
+# OS / Editor Files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# VSCode Settings (Optional)
+# ================================
+.vscode/

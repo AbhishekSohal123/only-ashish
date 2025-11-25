@@ -1,0 +1,201 @@
+Age,JobRole,MonthlyIncome,JobSatisfaction,Attrition
+50,Research Director,6688,2,No
+36,Sales Representative,7852,4,No
+29,Research Scientist,7215,2,No
+42,Research Director,8065,1,No
+40,Sales Executive,3931,2,No
+44,Human Resources,6408,1,No
+32,Human Resources,6962,2,No
+32,Research Scientist,6934,1,No
+45,Sales Representative,8274,1,No
+57,Laboratory Technician,6893,1,No
+45,Sales Representative,3710,4,No
+24,Human Resources,7182,2,No
+43,Manufacturing Director,4233,2,No
+23,Sales Executive,4601,2,No
+45,Research Scientist,5162,1,No
+51,Sales Executive,5777,2,No
+59,Healthcare Representative,2912,2,No
+23,Healthcare Representative,8233,1,No
+42,Sales Representative,3688,3,No
+54,Human Resources,9140,1,No
+33,Human Resources,3750,2,No
+43,Laboratory Technician,8563,1,No
+46,Laboratory Technician,5943,3,No
+48,Laboratory Technician,2567,1,No
+49,Manufacturing Director,3914,2,No
+37,Research Director,8652,3,No
+36,Manager,6897,4,No
+24,Research Director,5842,2,No
+58,Sales Executive,2000,3,No
+28,Research Director,8779,3,No
+42,Manufacturing Director,9740,4,No
+30,Sales Executive,9376,1,No
+39,Research Director,4769,1,No
+25,Manufacturing Director,6765,2,No
+46,Manager,6984,4,No
+35,Research Director,2945,1,No
+30,Manufacturing Director,6360,4,No
+47,Laboratory Technician,8142,1,No
+23,Human Resources,7528,3,No
+41,Laboratory Technician,3777,1,No
+49,Human Resources,4274,4,No
+28,Research Scientist,7581,3,No
+29,Research Scientist,7265,3,No
+56,Research Scientist,2000,3,No
+35,Manager,2000,4,No
+38,Laboratory Technician,5846,2,No
+57,Human Resources,4820,2,No
+25,Manufacturing Director,5403,2,No
+23,Sales Executive,5177,4,No
+27,Manufacturing Director,7968,3,No
+25,Sales Executive,6207,2,No
+50,Healthcare Representative,6535,4,No
+39,Manufacturing Director,3315,2,No
+47,Research Director,2000,1,No
+55,Research Director,8247,2,No
+31,Sales Representative,10286,2,No
+57,Laboratory Technician,5314,3,No
+35,Sales Executive,6498,4,No
+52,Sales Executive,6649,3,No
+36,Laboratory Technician,9350,3,No
+29,Manager,7777,3,No
+35,Sales Representative,6992,3,No
+44,Manager,6111,3,No
+42,Manager,6120,2,No
+37,Manager,3121,3,No
+39,Laboratory Technician,5233,3,No
+45,Manager,7772,4,No
+47,Research Director,5532,1,No
+46,Research Scientist,6088,2,No
+50,Healthcare Representative,3647,2,No
+36,Sales Executive,6891,2,No
+22,Sales Executive,3076,3,No
+46,Healthcare Representative,6579,3,No
+28,Laboratory Technician,5625,3,No
+30,Manufacturing Director,2513,4,No
+45,Laboratory Technician,8138,1,No
+22,Sales Executive,5672,3,No
+29,Sales Executive,9721,1,No
+45,Healthcare Representative,8956,4,No
+32,Manager,4241,2,No
+38,Laboratory Technician,4416,3,No
+29,Human Resources,3656,1,No
+56,Healthcare Representative,2827,1,No
+56,Research Director,5155,3,No
+54,Sales Executive,8887,2,No
+26,Healthcare Representative,2170,2,No
+49,Laboratory Technician,7703,2,No
+28,Sales Executive,7536,4,No
+30,Manufacturing Director,7109,1,No
+29,Healthcare Representative,7466,1,No
+33,Sales Representative,3791,1,No
+55,Sales Executive,7523,4,No
+54,Laboratory Technician,4901,1,No
+44,Research Scientist,2000,4,No
+45,Human Resources,6114,2,No
+58,Manager,4311,3,No
+56,Laboratory Technician,8717,1,No
+43,Research Director,5427,1,No
+48,Research Director,6091,2,No
+56,Research Scientist,6778,3,No
+22,Manager,5465,4,No
+56,Sales Representative,5792,3,No
+58,Research Scientist,7687,2,No
+35,Research Scientist,3867,2,No
+24,Sales Executive,4596,3,No
+22,Research Director,4065,4,No
+26,Sales Executive,8873,4,No
+47,Human Resources,4596,1,No
+35,Manager,5713,4,No
+48,Sales Representative,4798,3,No
+30,Sales Representative,5383,2,No
+36,Laboratory Technician,4525,1,No
+36,Research Scientist,6925,1,No
+47,Human Resources,3918,2,No
+34,Research Director,3295,4,No
+53,Sales Representative,4883,2,No
+53,Human Resources,4403,4,No
+25,Manufacturing Director,3324,2,No
+51,Manufacturing Director,5353,3,No
+58,Sales Executive,2679,4,No
+44,Research Director,9455,3,No
+36,Laboratory Technician,3014,1,No
+50,Sales Representative,4707,2,No
+57,Research Scientist,5192,1,No
+34,Research Scientist,9369,1,No
+53,Sales Representative,2539,1,No
+28,Manager,6284,1,No
+43,Laboratory Technician,8074,2,No
+49,Human Resources,5380,1,No
+23,Manager,3660,2,No
+27,Manager,5784,2,No
+49,Sales Executive,9054,3,No
+49,Manufacturing Director,4768,4,No
+41,Manager,8872,4,No
+51,Manager,6517,2,No
+32,Healthcare Representative,8465,3,No
+49,Sales Executive,6437,2,No
+46,Research Director,5031,2,No
+54,Healthcare Representative,9277,2,No
+22,Healthcare Representative,6450,3,No
+48,Sales Representative,6332,4,No
+34,Manufacturing Director,7615,3,No
+24,Manager,7848,1,No
+27,Manufacturing Director,7625,3,No
+29,Laboratory Technician,3298,3,No
+48,Sales Representative,4725,3,No
+30,Research Director,4686,3,No
+58,Manufacturing Director,4441,4,No
+54,Research Scientist,4255,1,No
+45,Laboratory Technician,4657,4,No
+36,Sales Executive,6671,4,No
+53,Research Director,6988,3,No
+53,Laboratory Technician,5996,2,No
+45,Sales Representative,5147,2,No
+33,Healthcare Representative,8550,4,No
+23,Healthcare Representative,5816,4,No
+24,Sales Representative,7874,3,No
+58,Human Resources,4861,4,No
+38,Healthcare Representative,6827,3,No
+23,Sales Executive,8684,2,No
+23,Sales Executive,2000,2,No
+49,Research Scientist,4689,1,No
+44,Manager,7187,2,No
+58,Human Resources,8425,4,No
+53,Research Director,6406,2,No
+54,Healthcare Representative,6099,3,No
+22,Sales Executive,9221,2,No
+40,Sales Representative,8547,1,No
+23,Healthcare Representative,4262,2,No
+47,Manager,6232,3,No
+53,Sales Representative,6720,3,No
+27,Laboratory Technician,9437,4,No
+53,Laboratory Technician,7732,2,No
+25,Healthcare Representative,5792,3,No
+32,Manager,6440,1,No
+38,Human Resources,2232,4,No
+59,Healthcare Representative,7937,1,No
+45,Sales Executive,7291,2,No
+26,Manufacturing Director,8424,2,No
+55,Healthcare Representative,5711,2,No
+27,Healthcare Representative,6256,4,No
+43,Sales Representative,5037,3,No
+32,Manufacturing Director,3703,4,No
+37,Sales Executive,4795,1,No
+54,Healthcare Representative,2361,4,No
+30,Sales Representative,7829,1,No
+27,Manager,2000,4,No
+37,Healthcare Representative,10064,3,No
+50,Manufacturing Director,2471,1,No
+24,Research Scientist,8999,2,No
+41,Manufacturing Director,4183,2,No
+57,Laboratory Technician,7122,4,No
+40,Sales Executive,4495,2,No
+47,Research Director,9347,1,No
+24,Healthcare Representative,6087,2,No
+40,Manufacturing Director,8147,3,No
+41,Research Director,6152,3,No
+53,Sales Representative,6705,4,No
+28,Research Scientist,7232,1,No
+54,Sales Executive,4942,3,No
